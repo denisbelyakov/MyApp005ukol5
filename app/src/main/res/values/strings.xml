@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Aplikace Objednávka V2</string>
+    <string name="title_question">Vyberte model kola a výbavu:</string>
+    <string name="bike_m10">Trek M10</string>
+    <string name="bike_m20">Trek M20</string>
+    <string name="bike_m30">Trek M30</string>
+    <string name="cb_fork">Odpružená vidlice (+10 000 Kč)</string>
+    <string name="cb_saddle">Gelové sedlo (+3 000 Kč)</string>
+    <string name="cb_bars">Ergonomické rohy (+5 000 Kč)</string>
+    <string name="final_price_default">Celková cena: 120 000 Kč</string>
+    <string name="price_label">Celková cena: %d Kč</string>
+    <string name="btn_order">Objednat</string>
+    <string name="summary_title">Rekapitulace objednávky</string>
+    <string name="selected_bike_default">Vybrané kolo: </string>
+    <string name="selected_bike_format">Vybrané kolo: %s</string>
+    <string name="extras_default">Příplatková výbava:\n- žádná</string>
+    <string name="extras_format">Příplatková výbava:\n%s</string>
+    <string name="no_extras">- žádná</string>
+    <string name="final_price_zero">Celková cena: 0 Kč</string>
+    <string name="terms_title">Obchodní podmínky</string>
+    <string name="terms_text">1. ÚVODNÍ USTANOVENÍ\nTyto obchodní podmínky upravují vzájemná práva a povinnosti smluvních stran vzniklé v souvislosti nebo na základě kupní smlouvy uzavírané mezi prodávajícím a kupujícím prostřednictvím internetového obchodu.\n\n2. UZAVŘENÍ KUPNÍ SMLOUVY\nVeškerá prezentace zboží umístěná ve webovém rozhraní obchodu je informativního charakteru a prodávající není povinen uzavřít kupní smlouvu ohledně tohoto zboží. Kupní smlouva vzniká odesláním objednávky kupujícím a jejím přijetím prodávajícím.\n\n3. CENA ZBOŽÍ A PLATEBNÍ PODMÍNKY\nCenu zboží a případné náklady spojené s dodáním zboží dle kupní smlouvy může kupující uhradit prodávajícímu bezhotovostně převodem na účet prodávajícího, nebo dobírkou při převzetí.\n\n4. ODSTOUPENÍ OD KUPNÍ SMLOUVY\nKupující bere na vědomí, že dle ustanovení občanského zákoníku nelze mimo jiné odstoupit od kupní smlouvy o dodávce zboží, které bylo upraveno podle přání kupujícího nebo pro jeho osobu.\n\n5. PRÁVA Z VADNÉHO PLNĚNÍ\nPráva a povinnosti smluvních stran ohledně práv z vadného plnění se řídí příslušnými obecně závaznými předpisy.\n\n6. OCHRANA OSOBNÍCH ÚDAJŮ\nOchrana osobních údajů kupujícího, který je fyzickou osobou, je poskytována v souladu s nařízením GDPR. Kupující souhlasí se zpracováním těchto svých osobních údajů: jméno a příjmení, adresa bydliště, identifikační číslo, daňové identifikační číslo, adresa elektronické pošty a telefonní číslo.\n\n7. ZÁVĚREČNÁ USTANOVENÍ\nPokud vztah založený kupní smlouvou obsahuje mezinárodní (zahraniční) prvek, pak strany sjednávají, že vztah se řídí českým právem. Tímto nejsou dotčena práva spotřebitele vyplývající z obecně závazných právních předpisů.</string>
+    <string name="btn_back">Zpět k úpravě</string>
+</resources>
